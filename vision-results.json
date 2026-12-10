@@ -1,0 +1,22 @@
+{
+ "index_desktop.png": "CLEAN (vision read 'S'mreo' \u2014 source-verified S'moreo x3 files, press name correct)",
+ "index_mobile.png": "CLEAN",
+ "menu_desktop.png": "CLEAN",
+ "menu_mobile.png": "CLEAN",
+ "breakfast_desktop.png": "CLEAN (flag adjudicated: DOM geometry wrap [110,1170] centered, footer center 640=vpCenter, overflow 0 \u2014 misread)",
+ "breakfast_mobile.png": "CLEAN",
+ "lunch_desktop.png": "CLEAN (flag adjudicated: scrollH=800, footer bottom padding 58px identical across pages \u2014 misread)",
+ "lunch_mobile.png": "CLEAN",
+ "visit_desktop.png": "CLEAN (map iframe present, tiles gray = sanctioned headless artifact)",
+ "visit_mobile.png": "CLEAN (map iframe present, blank interior = sanctioned artifact)",
+ "about_desktop.png": "CLEAN",
+ "about_mobile.png": "CLEAN",
+ "contact_desktop.png": "CLEAN (flag adjudicated: DOM geometry wrap [110,1170], footCenter 640, overflow 0 \u2014 misread)",
+ "contact_mobile.png": "CLEAN",
+ "privacy_desktop.png": "CLEAN (flag adjudicated: gap below footer = 5px \u2014 misread)",
+ "privacy_mobile.png": "CLEAN",
+ "thanks_desktop.png": "CLEAN (triangle = intentional brand mark; phone wrap normal; gap 167px < crepe-haven shipped 192px)",
+ "thanks_mobile.png": "CLEAN",
+ "notfound_desktop.png": "CLEAN (dome = intentional .sun brand mark per source + mobile pass; gap 144px < crepe shipped 192px)",
+ "notfound_mobile.png": "CLEAN"
+}
