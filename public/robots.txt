@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://camp-street-pancake-house-demo.up.railway.app/sitemap.xml

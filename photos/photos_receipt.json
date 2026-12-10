@@ -1,0 +1,69 @@
+{
+ "slug": "camp-street-pancake-house",
+ "biz": "Camp Street Pancake House",
+ "detail_name": "Camp Street Pancake House",
+ "matched_name": "Camp Street Pancake House",
+ "matched_addr": "214 W Camp St, East Peoria, IL 61611",
+ "fid": "0x880a59f0d061cf3d:0x25e4725838d8d86b",
+ "source": "google-maps-listing",
+ "harvested": "2026-12-09T23:35:17-0800",
+ "count": 6,
+ "photos": [
+  {
+   "file": "photo-1.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLekB1KkS5xBRjyQ84HbeYdrJ1-rmYmNK_mp7EzvAVBa9dLittKuml4mhJ8xBFgIrOiYZXXAgRSQ1hSIttF0nrDGVA3j5NYptdHHXOtTSYsBe9sDXa6yEyWd2_PLxSYPhnLgj4SjPJX-3S4=w900-h675-p-k-no",
+   "bytes": 122945,
+   "w": 900,
+   "h": 675,
+   "sha256": "72d3c4c48b63a99e",
+   "alt": "Camp Street Pancake House at night \u2014 illuminated gable sign reading Camp Street Pancake House above the entrance, red neon OPEN sign"
+  },
+  {
+   "file": "photo-2.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcKwuwSnvXwWuhzaM4eGxokOZpjlb2TAEM5HqZ6DFurKts2fNJhto27mUuxYNcnOND_PTwNaLQ-9bRLPhxcw7ohN4ffd6xqa797X8CY3fsaK_cSX4VEZzCp8VPF8oDO8krxuouT3PGw754D=w900-h675-p-k-no",
+   "bytes": 40965,
+   "w": 900,
+   "h": 675,
+   "sha256": "47a59a8ceb5f4967",
+   "alt": "A spoon stirring a dark coffee in a fluted white crock"
+  },
+  {
+   "file": "photo-3.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLd7Pl1AloPg4G7EuT65rX_UFBLvLKMyolSZ3Cg5MrYKoneVpYa_QrJUHt2dBI5fRGfUrXM4ipIacph8o3KOSvXloWOMENclQ4U0O4_ug7W8HFqtscSqUr0ukxSErOKVQ75xG4XXktbG09q4=w900-h675-p-k-no",
+   "bytes": 131614,
+   "w": 900,
+   "h": 675,
+   "sha256": "e9e0d2c97d31d432",
+   "alt": "A hand-breaded tenderloin on a domed brioche bun with waffle fries and a cup of sauce"
+  },
+  {
+   "file": "photo-4.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcJTwnWmXyr9Hoi1bQrVqKOaj_7HE9mFg2MJ9Sr-aZONriZ9im0p1RaVMv3jTlD_A0R1K__4oXhtsrx78lBYuLqEnKYdtfVIZBERhKt-R_MODpQg7XqGW3rcIAyZUH3vXctubh_Em4BYiR0=w900-h675-p-k-no",
+   "bytes": 126213,
+   "w": 900,
+   "h": 675,
+   "sha256": "eb3b9223daab5956",
+   "alt": "Three corn-tortilla tacos with egg, white cheese and pico de gallo"
+  },
+  {
+   "file": "photo-5.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLf4dtO0e2QrmN6ESN-HCikK4k7I5Hh8NGSa6PV7fIjrZuRkHPI5V_8ZNfdbOCKuv6JUFGdW5IV5YBOFmzDdeoFtXvD34_cbEyemLNMLJY1vdOwvnwRpHnU6xI44eZ_30g-pAPeBBfFANq3s=w900-h675-p-k-no",
+   "bytes": 79414,
+   "w": 900,
+   "h": 675,
+   "sha256": "79fef3145f8d93e1",
+   "alt": "A bowl of fresh fruit \u2014 apple, strawberry and pineapple"
+  },
+  {
+   "file": "photo-6.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeYAgXXQ1Dy-0UyA8BCMumzHMUuPar10NYq-Mpe8rS0avNI53bW8OqlnEI0IwKNvtviBJnyl-9rhqzEUhse8tDBdMjI5Qzmhp24895yk4SNe1ZE_OZeZF--0hbSGBURZDVIzAxk0LpYLZ4=w900-h675-p-k-no",
+   "bytes": 210901,
+   "w": 900,
+   "h": 675,
+   "sha256": "5c476f8a02963aae",
+   "alt": "A hand-breaded cutlet with tomato, dill chips, lettuce and fries on a wooden board"
+  }
+ ],
+ "photos_available_on_listing": 9,
+ "note": "alt text from 2026-12-09 vision battery; photo-3/4 recompressed to <=140KB via sips (photos-first size rule)"
+}

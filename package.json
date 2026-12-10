@@ -1,0 +1,12 @@
+{
+  "name": "camp-street-pancake-house-site",
+  "version": "1.0.0",
+  "description": "Camp Street Pancake House — East Peoria, IL (t_53b6fb42) template-v2 static site + contact relay",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
